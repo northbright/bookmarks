@@ -213,6 +213,7 @@
     * `-VincentHo`的评论: 标准色彩其实还可以的，nc看久了确实腻
 * [富士100v和xt3咋选？](https://www.zhihu.com/question/372569186)
   * 空间站里的阿香的评论: 谢谢回复呀！已经购买了XT4 之前因为体验过5d3的重量 所以感觉xt4重量还可以 也可以塞进包。而且去店里了试了一下 xt4握感比x100v好很多！
+* [现在双十一，富士xt3和xt30二代怎么选啊有点纠结了？？](https://www.zhihu.com/tardis/bd/ans/2266955309)
 
 #### 镜头
 * [【能猫测评】富士XF33 1.4 vs XF35 1.4 新时代的最佳挂机头？](https://www.bilibili.com/video/BV1944y1Y7vM/)
