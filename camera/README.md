@@ -217,6 +217,14 @@
 * [富士xt3重获新生](https://www.bilibili.com/video/BV1Xb1uzVE8N)
   * UP 使用第三方固件，让 XT-3 可以用 nc 和 5207 胶片模拟滤镜
   * 说在下一个视频中详细介绍怎样使用第三方固件
+* [【富士x100s】个人2k档最爱便携机，价格竟被理光GR2反超？](https://www.bilibili.com/video/BV1UJT563Ein)
+  * X-100S 没有 CC 滤镜，更没有 NC, NN, RA。但是他最喜欢 Provia(Std) 和 Pro Neg. Std(NS) 。
+  * 如果要体验 CC，加几百块上 X-100T。
+  * 2000 预算他最喜欢的，做工好复古。
+  * roykey - 哈哈和口味相投，我现在就是x100s zv1双持，过手了二十多台相机最后留下了这两台
+  * roykey - 现在这个价位我还是更推荐入x100t
+  * 空云道者 - 那为啥不买x100t 2500左右带cc还是1600w像素
+
 
 #### 镜头
 * [【能猫测评】富士XF33 1.4 vs XF35 1.4 新时代的最佳挂机头？](https://www.bilibili.com/video/BV1944y1Y7vM/)
