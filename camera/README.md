@@ -235,6 +235,8 @@
   * X-100, X-100S, X-100T, X-100F 一样的镜头，画质基本一样
   * X-100F 不建议买，无实质进步，价格贵
   * 相比较 X-100S，X-100T 多了 Classic Chrome(CC)滤镜，很适合扫街 
+* [富士X100T 2000元超级神机！](https://www.bilibili.com/video/BV1nmPjeSE7d)
+
 
 #### 镜头
 * [【能猫测评】富士XF33 1.4 vs XF35 1.4 新时代的最佳挂机头？](https://www.bilibili.com/video/BV1944y1Y7vM/)
