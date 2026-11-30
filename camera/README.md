@@ -196,6 +196,7 @@
 * [买滤镜送相机？富士X-T50简单开箱及体验](https://www.chiphell.com/forum.php?mod=viewthread&tid=2692220)
 * [【富士xt30 2代】香不香？全面解析优缺点、镜头搭配方案！](https://www.bilibili.com/video/BV1nP4y1H7T9/)
 * [【富士相机性价最高之一】XE3叨逼叨，翻车不可怕，机器香就行~](https://www.bilibili.com/video/BV1jJ411C7SN)
+  * 艾新TV - 这机器不错，之前用尼康单反，日常就用xe3拍，配合35 1.4效果很好，日常随拍轻便、逼格与画质全都有。后来灭门尼康，入了a7r3+35 2.8等镜头，这套富士从各个方面就没有优势了，随后也一起出了。
 * [【顾俊】富士 X-T30，入门的价格和机身，顶级的画质和性能](https://www.bilibili.com/video/BV1ix411o7Gk)
 * [富士XT30二代对比XS10/XE4如何选择？](https://www.bilibili.com/video/BV12b4y1t7cR)
 * [6000元买到富士旗舰机，比XT30Ⅱ、XE4强多了](https://www.bilibili.com/video/BV1Bm4y1V7VT/)
