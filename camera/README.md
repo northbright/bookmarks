@@ -253,8 +253,7 @@
   * 对焦设置 > Pre AF(预对焦) 关闭，会好很多
   * 节能模式关闭（电池还是不经用）。建议开高性能模式：对焦快一点。
   * 镜头肉的展示：F2 - F2.8 很肉
-
-
+* [富士XE4长期使用体验与实用技巧>>第一集](https://www.bilibili.com/video/BV1dT411j7WW)
 
 #### 镜头
 * [【能猫测评】富士XF33 1.4 vs XF35 1.4 新时代的最佳挂机头？](https://www.bilibili.com/video/BV1944y1Y7vM/)
