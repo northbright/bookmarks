@@ -27,6 +27,9 @@
 * [猫咪后腿无力走路不稳的病因维生素B1缺乏症](https://www.bilibili.com/video/BV12r4y1J7uL)
 * [猫咪养护心得｜我的猫猫20岁啦！](https://www.bilibili.com/video/BV1YC4y1j71W)
 
+## 视频
+* [狸花猫：快点做饭，我们饿了](https://www.bilibili.com/video/BV1cR1FzvEej)
+  * 弹幕提到：博主给小鱼干啃是对的 这样可以帮助清理牙齿
 
 ## 收容和领养
 * [想救助流浪动物但是找不到联系方式怎么办？](https://zhuanlan.zhihu.com/p/24628633)
