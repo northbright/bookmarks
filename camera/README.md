@@ -291,7 +291,7 @@
   * 有和佳能M200+22饼的大小和样片对比
   * 心里期待的是松下gx10
   * 只要给gx9加上lut功能 就是完美的随身机了 体积小对焦快镜头多 有导入lut功能色彩将会是最强的
-
+* [名字就已经决定了定位：开箱FUJI(副机)X100VI](https://www.chiphell.com/forum.php?mod=viewthread&tid=2611951)
 
 #### 镜头
 * [【能猫测评】富士XF33 1.4 vs XF35 1.4 新时代的最佳挂机头？](https://www.bilibili.com/video/BV1944y1Y7vM/)
