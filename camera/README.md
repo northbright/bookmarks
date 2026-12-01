@@ -274,6 +274,7 @@
   * 2016 年，富士为降低成本，将 入门级相机产品线（如 X-A 系列、X-M 系列、部分 X-T 系列）的研发与生产外包给 Xacti 公司
 * [Fujifilm X100T 评测(chiphell)](https://www.chiphell.com/article-12491-1.html)
   * 样片有猫猫
+  * pj1119: 轻便，好看就够了！！
 * [“史诗升级”| 从X100F至X100VI | REALA ACE样片(chiphell)](https://www.chiphell.com/thread-2598819-1-1.html)
   * 随着娃的出生和长大，X100F的对焦速度着实是有些让人捉急
   * X100V，可一万三的APSC那不是要我命嘛，于是果断找了个代拍原价拿下。
