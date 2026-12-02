@@ -294,6 +294,16 @@
   * 只要给gx9加上lut功能 就是完美的随身机了 体积小对焦快镜头多 有导入lut功能色彩将会是最强的
 * [名字就已经决定了定位：开箱FUJI(副机)X100VI](https://www.chiphell.com/forum.php?mod=viewthread&tid=2611951)
 * [不变的情怀 富士X100T复古便携相机评测(蜂鸟)](https://qicai.fengniao.com/497/4978500_all.html)
+* [X100T是一台好相机，但是我把它卖了。](https://www.bilibili.com/video/BV1aR4y1H7hB)
+  * 03:50 - 可以有 7 个自定义预设（包括胶片模拟等）在 Q 键菜单里
+  * UP 本人设置了 5 个预设
+    * C1 - ISO AUTO 6400, DR AUTO, 白平衡：室内，NR-2, L 3:2, RAW F, CC, H+1, S+2, Color+1, Sharp-1, 屏幕亮度+1
+    * C2 - ISO AUTO 3200, DR 400, 白平衡：太阳/云，NR-2, L 3:2, RAW F, V, H+2, S+0, Color-2, Sharp+0, 屏幕亮度-2
+    * C3 - ISO AUTO 3200, DR 400, 白平衡：K，NR-2, L 3:2, RAW F, S, H-2, S+0, Color-2, Sharp-1, 屏幕亮度-2
+    * C4 - ISO 200, DR 100, 白平衡: AUTO，NR+0, L 3:2, RAW F, Std, H+0, S+0, Color+0, Sharp+0, 屏幕亮度-2
+    * C6 - ISO AUTO 3200, DR 400, 白平衡：AUTO，NR-2, L 3:2, RAW F, CC, H-2, S-2, Color-2, Sharp-2, 屏幕亮度-2
+  * UP 觉得 28mm 太广，50mm 太窄，35mm 在中间正好
+  * 片尾有样片，基本都是直出。拍的很好。
 
 #### 镜头
 * [【能猫测评】富士XF33 1.4 vs XF35 1.4 新时代的最佳挂机头？](https://www.bilibili.com/video/BV1944y1Y7vM/)
