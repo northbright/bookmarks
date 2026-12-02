@@ -318,6 +318,7 @@
 #### 操作
 * [给富士新手的10条小建议](https://tieba.baidu.com/p/6181262575)
 * [新手拿到相机应该怎么设置，以及泛用的拍摄方法](https://tieba.baidu.com/p/9575799590)
+* [富士X100T 保姆级全面教学](https://www.bilibili.com/video/BV1BmHozAEXG)
 
 #### 胶片模拟
 * [Fuji X Weekly](https://fujixweekly.com/)
