@@ -304,6 +304,8 @@
     * C6 - ISO AUTO 3200, DR 400, 白平衡：AUTO，NR-2, L 3:2, RAW F, CC, H-2, S-2, Color-2, Sharp-2, 屏幕亮度-2
   * UP 觉得 28mm 太广，50mm 太窄，35mm 在中间正好
   * 片尾有样片，基本都是直出。拍的很好。
+* [富士X100T日常扫街——青岛渔村（经典正片模拟/JPG直出）](https://www.bilibili.com/video/BV1pt41197z2)
+  * UP 的海边照片拍的很好，用 CC 直出
 
 #### 镜头
 * [【能猫测评】富士XF33 1.4 vs XF35 1.4 新时代的最佳挂机头？](https://www.bilibili.com/video/BV1944y1Y7vM/)
