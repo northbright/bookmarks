@@ -393,6 +393,8 @@
 * [给富士新手的10条小建议](https://tieba.baidu.com/p/6181262575)
 * [新手拿到相机应该怎么设置，以及泛用的拍摄方法](https://tieba.baidu.com/p/9575799590)
 * [富士X100T 保姆级全面教学](https://www.bilibili.com/video/BV1BmHozAEXG)
+* [【催眠向】全网最详细的富士相机菜单设置视频！（bushi）](https://www.bilibili.com/video/BV1HF411s762/)
+  * Q菜单背景 - 透明。可以在Q菜单中调整白平衡 / 胶片模拟的时候，看见变化
 
 #### 胶片模拟
 * [Fuji X Weekly](https://fujixweekly.com/)
