@@ -54,14 +54,16 @@
 * SMART
   * [硬盘smart多项告警，还能继续使用吗?](https://www.zhihu.com/question/661579577)
 
-* 维修
-  * 希捷
-    * [识别硬盘声音并确定其含义](https://www.seagate.com/cn/zh/support/kb/identifying-hard-drive-sounds-and-determining-what-they-mean/)
-    * [SeaTools](https://www.seagate.com/cn/zh/support/downloads/seatools/)
-    * [【数据恢复】听声辨故障！氦气盘异响的几种可能性](https://www.bilibili.com/video/BV1Q1596GEMm)
+#### 维修和售后
+* 希捷
+  * [识别硬盘声音并确定其含义](https://www.seagate.com/cn/zh/support/kb/identifying-hard-drive-sounds-and-determining-what-they-mean/)
+  * [SeaTools](https://www.seagate.com/cn/zh/support/downloads/seatools/)
+  * [【数据恢复】听声辨故障！氦气盘异响的几种可能性](https://www.bilibili.com/video/BV1Q1596GEMm)
   * [国行希捷银河18T 使用3个月后翻车](https://tieba.baidu.com/p/8475530129)
-  * 软件
-    * [我愿称之为最强数据恢复神器-Rstudio](https://www.bilibili.com/video/BV1FC4y1P795)
+  * [实操 --- 个人用户希捷硬盘保修； 结果满意](https://www.chiphell.com/thread-2497982-1-1.html)
+
+* 软件
+  * [我愿称之为最强数据恢复神器-Rstudio](https://www.bilibili.com/video/BV1FC4y1P795)
 
 ## SSD
 * [NVMe比SATA接口的SSD究竟快在哪里？](https://zhuanlan.zhihu.com/p/40497397)
