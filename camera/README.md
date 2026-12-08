@@ -380,6 +380,7 @@
   * 天才少年达芬奇: 虽然性能都差不多，但是我还是喜欢富士的xe4
     * 推荐xe5多一些，比4代好了很多，特别是做工和用料
 * [【CamLogic相机逻辑】富士 X100T X-T1](https://www.bilibili.com/video/BV16x411K7Tp/)
+* [便携新的选择｜富士X100VI首发(chiphell)](https://www.chiphell.com/forum.php?mod=viewthread&tid=2587908)
 
 #### 镜头
 * [【能猫测评】富士XF33 1.4 vs XF35 1.4 新时代的最佳挂机头？](https://www.bilibili.com/video/BV1944y1Y7vM/)
