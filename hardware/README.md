@@ -61,6 +61,7 @@
   * [【数据恢复】听声辨故障！氦气盘异响的几种可能性](https://www.bilibili.com/video/BV1Q1596GEMm)
   * [国行希捷银河18T 使用3个月后翻车](https://tieba.baidu.com/p/8475530129)
   * [实操 --- 个人用户希捷硬盘保修； 结果满意](https://www.chiphell.com/thread-2497982-1-1.html)
+  * 希捷微信小程序：Seagate希捷服务之家
 
 * 软件
   * [我愿称之为最强数据恢复神器-Rstudio](https://www.bilibili.com/video/BV1FC4y1P795)
