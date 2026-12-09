@@ -1,25 +1,25 @@
-# Phone(手机)
+# iPhone
 
 ## 贴膜
 * [智能手机（如 iPhone）到底要不要贴膜？应该贴哪种膜？](https://www.zhihu.com/question/20338403)
 
-## iPhone
+## Articles
 * [iphone13全系全亮度pwm调光频率480Hz，是否比12更伤眼？](https://www.zhihu.com/question/488721648)
 * [LTPO屏幕存在缺陷？苹果iPhone13发布会上没有说的事！（2）全亮度低频PWM调光瞎眼屏？LTPO技术及频闪危害解析](https://www.bilibili.com/video/BV17341127hm)
 * [2023年苹果数据线怎么选？| 哪些品牌苹果快充线值得入手？| 真实使用体验总结+实用避坑指南（附多款iPhone备用数据线推荐）](https://www.zhihu.com/tardis/bd/art/502460172)
 * 电池
   * [诺希手机电池怎么样？](https://www.zhihu.com/question/263677649/answer/1839604700)
 
-#### iPhone 14 Pro Max
+## iPhone 14 Pro Max
 * [iPhone 14PM只要拆机，就有很大风险损失一块屏幕](https://www.bilibili.com/video/BV1WeYPzHE1h/)
 
-#### iPhone 15 Pro Max
+## iPhone 15 Pro Max
 * [购买iPhone15 Pro/Pro Max前，一定要了解的3大缺陷！（实际测试）feat. 碎屏/发热/续航/摄像头｜大耳朵TV](https://www.bilibili.com/video/BV1Aj411b7dS)
 
-#### iPhone 16 Pro Max
+## iPhone 16 Pro Max
 * [5折买的全新 iPhone16 Pro Max，美版为啥这么便宜？](https://www.bilibili.com/video/BV1kt7WzAEZB)
 
-#### iPhone 17 Pro Max
+## iPhone 17 Pro Max
 * [带你看6000块的美版的17PM是怎么样改卡的~](https://www.bilibili.com/video/BV1Xa7V6zELY/)
 * [下单17pm1tb的兄弟想看一下沉浸式长远改卡，满足他～](https://www.bilibili.com/video/BV1pEE26HE26)
 * [粉丝6500拿下美版iPhone17Pro Max！网友：不推荐！](https://zhuanlan.zhihu.com/p/1999194119369683175)
