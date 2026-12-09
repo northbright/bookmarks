@@ -47,3 +47,6 @@
 ## 维修
 * [冯主任手机维修](https://space.bilibili.com/3494350591887746)
   * 微信小程序：冯主任维修
+
+## 保修
+* [查看设备保障状态和相关权益](https://checkcoverage.apple.com/)
