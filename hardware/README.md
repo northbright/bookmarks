@@ -249,3 +249,6 @@
 
   * [V720APP是由广州钱柜物联科技有限公司自主研发、生成的监控视频产品配套进行配网使用的APP](https://v720.naxclow.com/#/)
   * [A9--V720APP操作视频](https://www.bilibili.com/video/BV1wu4y127Lm)
+
+## 数位板/数位屏
+* [绘王比wacom差在哪里？](https://www.zhihu.com/tardis/bd/ans/2731469170)
