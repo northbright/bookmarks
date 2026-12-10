@@ -382,6 +382,16 @@
 * [【CamLogic相机逻辑】富士 X100T X-T1](https://www.bilibili.com/video/BV16x411K7Tp/)
 * [便携新的选择｜富士X100VI首发(chiphell)](https://www.chiphell.com/forum.php?mod=viewthread&tid=2587908)
 * [富士X70和富士X100F，我选了谁？](https://www.bilibili.com/video/BV1RyTUzwEa4/)
+* [2026年，我为何买一部九年前的机器？X100F依然是优秀的“口袋备机”](https://www.bilibili.com/video/BV1uHL16SEap)
+  * X100F 开始: 快门旋钮下面可以调节感光度
+  * X100F 开始: 光圈环可以 1/3 档调节，之前都是整档
+  * X100F 开始: 有摇杆，同时是最后一代保留背面组合键
+  * 功能键的设置
+    * 取景器拨杆: 白平衡
+    * 顶部 Fn: 测光模式
+    * 组合键“左”: 胶片模式
+    * 组合键“下”: 闪光灯
+    * 组合键“右”: ND 滤镜（强光下使用，降低快门速度）
 
 #### 镜头
 * [【能猫测评】富士XF33 1.4 vs XF35 1.4 新时代的最佳挂机头？](https://www.bilibili.com/video/BV1944y1Y7vM/)
