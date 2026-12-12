@@ -423,6 +423,8 @@
 * [富士X100T 保姆级全面教学](https://www.bilibili.com/video/BV1BmHozAEXG)
 * [【催眠向】全网最详细的富士相机菜单设置视频！（bushi）](https://www.bilibili.com/video/BV1HF411s762/)
   * Q菜单背景 - 透明。可以在Q菜单中调整白平衡 / 胶片模拟的时候，看见变化
+* [富士x100v拍了很多照片但是快门数不变怎么回事?](https://www.zhihu.com/question/582084741)
+  * 王晨: 正常。富士X-100系列用的是镜间快门，相机系统统计快门数只是以整100次为一个单位，也就是说，它的快门计数只能精确到百位
 
 #### 胶片模拟
 * [Fuji X Weekly](https://fujixweekly.com/)
