@@ -2,6 +2,7 @@
 
 ## 二手相机
 * [1000-4000元新手入坑的二手相机推荐-2026/07/17-我叫丐帮帮主](https://www.bilibili.com/video/BV1ozNC6AE5J)
+* [我用过数百台相机，这十台是最好的！](https://www.bilibili.com/video/BV1hFY26vEF7/)
 
 ## 理光
 
