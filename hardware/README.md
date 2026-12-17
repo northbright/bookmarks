@@ -106,6 +106,7 @@
 * [怎么判断macbook电池循环次数被清零过及健康度被刷过？顺便说一句所有不需要你提供学生身份验证和教师身份验证的所谓“教育机”都被广州卖家翻新过电池信息](https://www.bilibili.com/video/BV1Ha4y1C7CJ)
 * [如何判断macbook是全新还是二手后封](https://www.bilibili.com/video/BV1Ac4dz5E3f)
   * 使用 [coconutBattery4](https://coconut-flavour.com/coconutbattery/) 看硬盘通电时间(几小时)，硬盘写入量(<200GB)
+* [A2141和A2251当之无愧](https://www.bilibili.com/video/BV1XBE2zmEeG)
 
 ## 光猫
 * [上海电信更换光猫的相关问题](https://v2ex.com/t/681033)
