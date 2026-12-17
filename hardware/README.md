@@ -101,6 +101,8 @@
 * [macOS 卡顿或无法启动怎么办？教你重置Mac苹果SMC、NVRAM、PRAM](https://zhuanlan.zhihu.com/p/357399617)
 * [Error code -36 MacBook Air M1 with Big Sur](https://discussions.apple.com/thread/252723334)
 * [年轻人的第一台Mac电脑？——Mac Mini 2024开箱体验](https://www.chiphell.com/thread-2651106-1-1.html)
+* [2019款16寸和15.4寸不是一台机子A2141和A1990选购指南，19款16寸鉴定鉴别验机测评方法分享，二手苹果笔记本电脑MacBook Pro](https://www.bilibili.com/video/BV1ui1ez1EdB)
+  * 2019款 15.4 寸有硬伤，屏幕老化变色。只推荐 16 寸。
 
 ## 光猫
 * [上海电信更换光猫的相关问题](https://v2ex.com/t/681033)
