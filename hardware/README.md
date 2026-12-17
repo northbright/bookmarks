@@ -103,6 +103,8 @@
 * [年轻人的第一台Mac电脑？——Mac Mini 2024开箱体验](https://www.chiphell.com/thread-2651106-1-1.html)
 * [2019款16寸和15.4寸不是一台机子A2141和A1990选购指南，19款16寸鉴定鉴别验机测评方法分享，二手苹果笔记本电脑MacBook Pro](https://www.bilibili.com/video/BV1ui1ez1EdB)
   * 2019款 15.4 寸有硬伤，屏幕老化变色。只推荐 16 寸。
+* [怎么判断macbook电池循环次数被清零过及健康度被刷过？顺便说一句所有不需要你提供学生身份验证和教师身份验证的所谓“教育机”都被广州卖家翻新过电池信息](https://www.bilibili.com/video/BV1Ha4y1C7CJ)
+* [如何判断macbook是全新还是二手后封](https://www.bilibili.com/video/BV1Ac4dz5E3f)
 
 ## 光猫
 * [上海电信更换光猫的相关问题](https://v2ex.com/t/681033)
