@@ -107,6 +107,7 @@
 * [如何判断macbook是全新还是二手后封](https://www.bilibili.com/video/BV1Ac4dz5E3f)
   * 使用 [coconutBattery4](https://coconut-flavour.com/coconutbattery/) 看硬盘通电时间(几小时)，硬盘写入量(<200GB)
 * [A2141和A2251当之无愧](https://www.bilibili.com/video/BV1XBE2zmEeG)
+* [MacBook苹果电脑美版跟国行有什么区别？](https://www.bilibili.com/video/BV1SkQCBPExn)
 * [苹果笔记本电脑macbook国行才是正品、外版都是垃圾？也不知道有些做生意的讲话目的是啥](https://www.bilibili.com/video/BV16T4y1B7eu/)
 
 ## 光猫
