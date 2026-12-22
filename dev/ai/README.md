@@ -4,6 +4,13 @@
 * [AI、模型、Agent 与智能体——从能力到系统形态的一次性讲清](https://zhuanlan.zhihu.com/p/2001280618865116711)
 * [Hermes、Codex、Claude Code、OpenClaw 深度对比：四大终端 AI Agent 完整选型指南](https://segmentfault.com/a/1190000047758441)
 * [继OpenClaw养虾爆火后](https://baijiahao.baidu.com/s?id=1866964379132575190)
+* [OpenAI 工程师教你指导 AI 智能体：开发复杂项目用“五步法”逐步推进](https://m.ithome.com/html/1042569.htm)
+  * 推荐的一套使用智能体开发复杂项目的流程，其中认为最好的办法是“分五步走”。
+    * 写一份详细的需求说明书，让模型向你提问，厘清需求。
+    * 用 HTML 制作交互式原型，涵盖核心操作流程、界面设计等内容，反复调整直至满意。
+    * 把上述背景信息交给智能体，拆分任务，逐项开发。
+    * 视需要继续调整。
+    * 如果最后发现偏离预期太远，就推倒重来，用上从中获得的新信息。
 
 ## Harness Engineering
 * [为什么 2026 年真正重要的是 Harness Engineering？](https://mp.weixin.qq.com/s/RwWfknFIFvJPIdsJMgeNiQ)
