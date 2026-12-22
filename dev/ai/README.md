@@ -15,11 +15,9 @@
 ## Harness Engineering
 * [为什么 2026 年真正重要的是 Harness Engineering？](https://mp.weixin.qq.com/s/RwWfknFIFvJPIdsJMgeNiQ)
 
-## GPT
-* [13 条咒语挖掘 GPT-4 最大潜力，Github 万星 AI 导师火了，网友：隔行再也不隔山了](https://m.ithome.com/html/699834.htm)
-
 ## Chat-GPT && Codex
 #### Articles
+* [13 条咒语挖掘 GPT-4 最大潜力，Github 万星 AI 导师火了，网友：隔行再也不隔山了](https://m.ithome.com/html/699834.htm)
 * [全网最全！40分钟全面掌握Codex～【附完整文档】](https://www.bilibili.com/video/BV1Nd596vEyU)
   * 评论
     * 灵灵铃: 搭配CCX+CC SWITCH可以接入DEEPSEEK，B站有教程
@@ -27,6 +25,7 @@
 * [codex增强教程 对话丢失？装不了插件？想接deepseek？一个视频讲清楚](https://www.bilibili.com/video/BV1y17C6GEQX)
 * [CCSwitch重大更新！Codex终于支持任意大模型，DeepSeek实测真香！ 保姆级教程](https://www.bilibili.com/video/BV1fSVU6gEXY)
 * [不用代充、不买虚拟卡！用自己的国内银行卡订上 ChatGPT Plus｜解锁 codex claude 保姆级教程!!!](https://www.bilibili.com/video/BV1HeCazHEeK/)
+* [如何看待2026年12月15日，ChatGPT的聊天模式和codex正式合并？](https://www.zhihu.com/question/2116101745856222039)
 
 ## Sub2API
 * [自建 API 中转站：告别模型造假和跑路，Sub2Api 一站搞定](https://1opc.ai/article/731/openclaw-api-sub2api-cloudflare-docker-codex-claud)
