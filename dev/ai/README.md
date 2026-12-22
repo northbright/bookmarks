@@ -109,3 +109,5 @@
 #### 应用
 * [Awesome OpenClaw 最佳用例合集（中文版）](https://github.com/AlexAnys/awesome-openclaw-usecases-zh)
 
+## WorkBuddy
+* [WorkBuddy最值得推荐的15个技能（10月最新版）](https://zhuanlan.zhihu.com/p/2092585426334790716)
