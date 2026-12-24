@@ -11,6 +11,11 @@
     * 把上述背景信息交给智能体，拆分任务，逐项开发。
     * 视需要继续调整。
     * 如果最后发现偏离预期太远，就推倒重来，用上从中获得的新信息。
+* [花1000亿Token雇神替我打工365天后……](https://www.bilibili.com/video/BV1WTUrz8E1i/)
+  * UP 写了一个网页键盘驱动网站：<https://letmedrive.cn/>
+  * 开源了 [SymHost · 个人 AI 系统开源套件](https://github.com/Mukicheung/SymHost)
+  * 04:31 提到 Google 高级工程师 Philipp Schmid 的[博客](https://www.philschmid.de/superhuman-bash) 写到把 agent harness 包装外围都删掉(90%)，只保留 bash 和看图工具。干活准确率保持一致，Token 使用量少了一半。
+  * Dalwin: 确实是，玩 AI 最重要的就是搭建脱离模型能力的舒适圈生态，也就是各种本地的软件小工具、小脚本
 
 ## Harness Engineering
 * [为什么 2026 年真正重要的是 Harness Engineering？](https://mp.weixin.qq.com/s/RwWfknFIFvJPIdsJMgeNiQ)
