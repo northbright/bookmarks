@@ -16,6 +16,14 @@
   * 开源了 [SymHost · 个人 AI 系统开源套件](https://github.com/Mukicheung/SymHost)
   * 04:31 提到 Google 高级工程师 Philipp Schmid 的[博客](https://www.philschmid.de/superhuman-bash) 写到把 agent harness 包装外围都删掉(90%)，只保留 bash 和看图工具。干活准确率保持一致，Token 使用量少了一半。
   * Dalwin: 确实是，玩 AI 最重要的就是搭建脱离模型能力的舒适圈生态，也就是各种本地的软件小工具、小脚本
+* [Mac Studio + MiniMax H3 + AI Agent 搭建视频制作工坊：我在睡觉，AI 在通宵拍片！](https://www.bilibili.com/video/BV1z3UjzSEbo)
+  * Up 最后开源了 3 个 Agent Skill 和工具
+    * [mv-video-production](https://github.com/tanjishengwu001/mv-video-production)
+      * 用歌曲或对白音轨加参考图制作 MV、音乐短剧和对白剧集
+    * [explainer-video-production](https://github.com/tanjishengwu001/explainer-video-production)
+      * 科普短片制作
+    * [mac-ai-kit](https://github.com/tanjishengwu001/mac-ai-kit)
+      * Mac AI Kit · 本地 AI 创作工坊: 面向 Apple Silicon Mac：安装本地 AI 工具、管理模型、诊断环境，并按需管理服务。
 
 ## Harness Engineering
 * [为什么 2026 年真正重要的是 Harness Engineering？](https://mp.weixin.qq.com/s/RwWfknFIFvJPIdsJMgeNiQ)
