@@ -150,5 +150,5 @@
 ## Qwen4-35B-A3B
 * [这个开源模型，拯救了我失去AI的焦虑 | Qwen4-35B-A3B深度使用报告](https://www.bilibili.com/video/BV19pSFzcEkM)
 
-## 训练
+## Text to Image(文生图)
 * [在 Mac 上训练一个「专属角色」：用本地 FLUX + LoRA 让 AI 每次都画出同一个人](https://blog.mushroom.cv/blog/train-character-lora-local-flux-mac/)
