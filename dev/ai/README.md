@@ -154,6 +154,7 @@
 #### Articles
 * [在 Mac 上训练一个「专属角色」：用本地 FLUX + LoRA 让 AI 每次都画出同一个人](https://blog.mushroom.cv/blog/train-character-lora-local-flux-mac/)
 * [出图效率倍增！47个高质量 Stable Diffusion 常用模型推荐](https://zhuanlan.zhihu.com/p/633779052)
+* [【AI绘画进阶篇】（手把手教你炼丹）喂饭级LoRA模型训练教程(上)](https://zhuanlan.zhihu.com/p/634889947)
 
 #### Draw Things
 * [Draw Things 教程：Mac 免费 AI 生图与模型推荐](https://www.heyuan110.com/zh/posts/ai/2026-02-15-draw-things-ultimate-guide/)
