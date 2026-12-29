@@ -151,4 +151,8 @@
 * [这个开源模型，拯救了我失去AI的焦虑 | Qwen4-35B-A3B深度使用报告](https://www.bilibili.com/video/BV19pSFzcEkM)
 
 ## Text to Image(文生图)
+#### Articles
 * [在 Mac 上训练一个「专属角色」：用本地 FLUX + LoRA 让 AI 每次都画出同一个人](https://blog.mushroom.cv/blog/train-character-lora-local-flux-mac/)
+
+#### Draw Things
+* [Draw Things 教程：Mac 免费 AI 生图与模型推荐](https://www.heyuan110.com/zh/posts/ai/2026-02-15-draw-things-ultimate-guide/)
