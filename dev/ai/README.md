@@ -11,6 +11,9 @@
     * 把上述背景信息交给智能体，拆分任务，逐项开发。
     * 视需要继续调整。
     * 如果最后发现偏离预期太远，就推倒重来，用上从中获得的新信息。
+* [曝字节跳动前AI负责人吴永辉即将离职，理由为「个人原因」，为何选择在此时离职？可能将由谁接替他>的职位？](https://www.zhihu.com/question/2119545259558564985)
+
+## 本地部署
 * [花1000亿Token雇神替我打工365天后……](https://www.bilibili.com/video/BV1WTUrz8E1i/)
   * UP 写了一个网页键盘驱动网站：<https://letmedrive.cn/>
   * 开源了 [SymHost · 个人 AI 系统开源套件](https://github.com/Mukicheung/SymHost)
@@ -43,8 +46,6 @@
     * 这两方面应该都不如，我是跑了 10 个编程项目的感受
     * AI阿鲁巴: 这个muse模型最被低估。前端不是它的强项，但是其他方面（除了知识库）几乎吊打125b以下模型。底子极其扎实。可以看一下我最近的视频，有和qwen4对比视频，另外早上还会发布一个新的，和法国95bnano，qwen4，qwen3.8flash的直接对比。我总结一下，除非新的qwen4 27b能够一鸣惊人，直接干到astra的level，不然muse这款模型就是本地部署的dense模型新神。
   * Alex青帝: 硬件5090 32g满血，qwen3.8 27B q6，本来是给花钱的api打小工的，但是qwen的的思维反刍太狠了，开thinking两轮对话跑完100k上下文直接撑爆，一个中等任务等输出我最多等了一个小时还在思考！关闭thing思维链后，不思考了开始反复调工具，直接调用了一百多次工具（我受不了关了），而测试问题仅仅是本电脑有没有装Office。后来打开think看里面全是wait also wait hmm but、一直在各种思维反刍，我反复调整了执行sop（系统提示词），调整温度、调整各种参数，根本没用。下载了glimmer1.5 q5 你猜怎么着，他妈的开256K上下文占的显存比qwen100k还小，速度狂奔，我又改回最早的严格审核版执行sop（qwen因为反刍我换了宽松的sop提示词），跑起来飞快，指令正确，和deepV4.1flash 1214的api居然体感差不多！草了，之所以没升级qwen4是因为和ollama有个什么不兼容，而且看各种案例说qwen4思维反刍更严重，反正我是吹爆glimmer了
-
-* [曝字节跳动前AI负责人吴永辉即将离职，理由为「个人原因」，为何选择在此时离职？可能将由谁接替他的职位？](https://www.zhihu.com/question/2119545259558564985)
 
 * [2026年本地AI TOP10评选 (1~5名)](https://www.bilibili.com/video/BV1yXSMzkEQ5)
   * Diffusion 类候选
@@ -109,89 +110,95 @@
     * 生物科代表Intern: 最多V4 flash，4.1很大的你想多了
     * 不会扫码: 省token方面肯定回不了本，目前个人看来就两点比较强。1 是为了运行无审查版的本地大模型。2 为了防止隐私泄露。如果没有这两点需求，根本没必要去研究部署本地大模型。
 
-## Harness
+## Harness(Agent)
 * [为什么 2026 年真正重要的是 Harness Engineering？](https://mp.weixin.qq.com/s/RwWfknFIFvJPIdsJMgeNiQ)
 * [DeepSeek-V4.1-Flash-1017 应该搭配 哪个 Agent？ ？](https://www.zhihu.com/question/2095136056333096242)
 
-## Chat-GPT && Codex
-#### Articles
-* [13 条咒语挖掘 GPT-4 最大潜力，Github 万星 AI 导师火了，网友：隔行再也不隔山了](https://m.ithome.com/html/699834.htm)
+#### OpenClaw
+* Articles
+  * [OpenClaw 凉了吗？我们和它的核心开发者聊了聊](https://baijiahao.baidu.com/s?id=1865492701930414645)
+  * [[Bug] Webchat avatar endpoint /avatar/{agentId} returns 404 even with valid IDENTITY.md avatar #38439(看zhuSilence的回答：大小在2M以内才可以显示)](https://github.com/openclaw/openclaw/issues/38439)
+  * [Awesome OpenClaw 最佳用例合集（中文版）](https://github.com/AlexAnys/awesome-openclaw-usecases-zh)
+* Setup
+  * [OpenClaw的安装与配置详细教程（Windows11+WSL2+Deepseek）](https://zhuanlan.zhihu.com/p/2008182925712183676)
+  * [OpenClaw WSL 安装指南](https://github.com/spoto-team/openclaw-wsl-guide/tree/main)
+    * [OpenClaw 国内 API 配置指南](https://github.com/spoto-team/openclaw-minimax-guide)
+    * [Ubuntu 虚拟机安装 OpenClaw 完整流程](https://github.com/spoto-team/openclaw-ubuntu-guide)
+  * [OpenClaw保姆级教程：带你免费调用Qwen3.5，小白也能懂！(ollama)](https://www.bilibili.com/video/BV19CZeBPEfa)
+  * [OpenClaw 用 npm 全局安装总失败，明明 Git 和 Node 都装好了，到底卡在哪一步？](https://wenku.csdn.net/answer/59vsevto4tyo)
+  * [[Bug]: Open claw installation fails on npm: ! npm install failed for openclaw@latest #23861](https://github.com/openclaw/openclaw/issues/23861)
+* Models
+  * MiniMax
+    * * [在 OpenClaw（原 Clawdbot）中配置 MiniMax M2.5 模型](https://platform.minimaxi.com/docs/coding-plan/openclaw)
+    * [Openclaw+Minimax使用体验指南](https://blog.csdn.net/weixin_45970022/article/details/158650269)
+    * [OpenClaw大模型切换踩坑指南：从Kimi2.5到MiniMax2.1的配置经验分享](https://zhuanlan.zhihu.com/p/2004167342167434258)
+    * [Openclaw+Minimax使用体验指南](https://blog.csdn.net/weixin_45970022/article/details/158650269)
+    * [配置国产大模型：通义千问 / 智谱 GLM / Moonshot 接入指南](https://clawcn.net/guides/domestic-models)
+    * [MiniMax又又来吃龙虾肉了！OpenClaw真·一键部署，还有上万专家智能体等你差遣](https://zhuanlan.zhihu.com/p/2010135021806195410)
+    * [超详细教程：打通OpenClaw与Discord，用MiniMax 2.1打造你的超级AI助手](https://cloud.tencent.com/developer/article/2626781)
+    * [MiniMax 与 OpenClaw 更搭：为什么这对组合才是国内玩家的最优解](https://zhuanlan.zhihu.com/p/2005947884269499490)
+* Channel
+  * 飞书
+    * [飞书](https://docs.openclaw.ai/zh-CN/channels/feishu)
+    * [Clawdbot 对接飞书详细教程 手把手搭建你的专属 AI 助手](https://blog.csdn.net/qq_31470439/article/details/157502232)
+    * [一文完全搞懂OpenClaw（Clawdbot）附飞书对接教程！](https://www.feishu.cn/content/article/7602519239445974205)
+    * [OpenClaw飞书官方插件使用指南（公开版）](https://bytedance.larkoffice.com/docx/MFK7dDFLFoVlOGxWCv5cTXKmnMh)
+    * [OpenClaw 完整安装与配置文档（包含Minimax/deepseek模型接入、飞书机器人接入）](https://zhuanlan.zhihu.com/p/2012898191738156487)
+    * [飞书 AI 助手](https://github.com/AlexAnys/awesome-openclaw-usecases-zh/blob/main/usecases/cn-feishu-ai-assistant.md)
+    * [飞书官方插件安装指南](https://github.com/AlexAnys/openclaw-feishu/blob/main/docs/feishu-official-plugin.md)
+  * [OpenClaw 里 TAVILY_API_KEY 明明写在 ~/.bashrc，为什么还是失效？一次完整排查与修复](https://blog.csdn.net/weixin_41736460/article/details/158769952)
+* Security
+  * [赶快避坑！新版龙虾变傻了？](https://www.bilibili.com/video/BV1ATPQz5EMT)
+  * [局域网访问 OpenClaw 配置指南](https://blog.csdn.net/liuzi511/article/details/158928391)
+  * [OpenClaw 完全部署指南：从入门到安全加固](https://zhuanlan.zhihu.com/p/2004187601276540473)
+  * [别等被盗了才后悔：AI 项目必做的 API Key 安全配置，10 分钟搞定](https://zhuanlan.zhihu.com/p/2012152136667002644)
+  * [Keep your API keys safe in OpenClaw: A guide to secrets](https://lumadock.com/tutorials/openclaw-secrets-management)
+  * [API Key Management and Secret Rotation for Openclaw](https://www.openclawsetuppro.com/learn/openclaw-api-key-management)
+* Browser
+  * [OpenClaw浏览器在Linux中的配置指南](https://juejin.cn/post/7615932190786748470)
+
+#### Codex
 * [全网最全！40分钟全面掌握Codex～【附完整文档】](https://www.bilibili.com/video/BV1Nd596vEyU)
   * 评论
     * 灵灵铃: 搭配CCX+CC SWITCH可以接入DEEPSEEK，B站有教程
-    * RPMD: 目前ai工具淘汰非常快，普通人没必要额外学第三方的各种工具，认准大模型公司自家的工具就行，从openai公司推出的codex桌面端就能看出来，它的能力越来越强，也越来越适合小白使用，完全没必要搞年初时兴起的小龙虾爱马仕。目前最好用的agent和大模型搭配就是claude code+opus或者codex+gpt。你要是没海外购买的渠道，就用cc switch换成国产模型或者使用中转站。
+    * RPMD: 目前ai工具淘汰非常快，普通人没必要额外学第三方的各种工具，认准大模型公司自家的工具就
+行，从openai公司推出的codex桌面端就能看出来，它的能力越来越强，也越来越适合小白使用，完全没必要>搞年初时兴起的小龙虾爱马仕。目前最好用的agent和大模型搭配就是claude code+opus或者codex+gpt。你要
+是没海外购买的渠道，就用cc switch换成国产模型或者使用中转站。
 * [codex增强教程 对话丢失？装不了插件？想接deepseek？一个视频讲清楚](https://www.bilibili.com/video/BV1y17C6GEQX)
 * [CCSwitch重大更新！Codex终于支持任意大模型，DeepSeek实测真香！ 保姆级教程](https://www.bilibili.com/video/BV1fSVU6gEXY)
 * [不用代充、不买虚拟卡！用自己的国内银行卡订上 ChatGPT Plus｜解锁 codex claude 保姆级教程!!!](https://www.bilibili.com/video/BV1HeCazHEeK/)
 * [如何看待2026年12月15日，ChatGPT的聊天模式和codex正式合并？](https://www.zhihu.com/question/2116101745856222039)
 
-## Sub2API
-* [自建 API 中转站：告别模型造假和跑路，Sub2Api 一站搞定](https://1opc.ai/article/731/openclaw-api-sub2api-cloudflare-docker-codex-claud)
-* [小白自建中转站，应该选什么项目？一篇讲清 CPA、NewAPI 和 sub2api](https://zhuanlan.zhihu.com/p/2025962117715477263)
+#### OpenCode
+* [OpenCode 超级详细入门指南，打造你的高效 AI 编程助手](https://zhuanlan.zhihu.com/p/1991988522329085820)
+* [Codex + Opencode Go + DeepSeek V4.1 Flash：瞪不完，根本瞪不完（附配置方法和脚本）](https://zhuanlan.zhihu.com/p/2099479735017460949)
+  * 知乎用户VWi0R7: 直接给 codex 上 ccswitch 不用正那么多事儿了
+  * systemX1: OpenCode go的速度比官方的慢多了
 
-## DeepSeek
+#### WorkBuddy
+* [WorkBuddy最值得推荐的15个技能（10月最新版）](https://zhuanlan.zhihu.com/p/2092585426334790716)
+* [workbuddy 70元月套餐和opencode go套餐哪个划算？](https://www.zhihu.com/question/2066190043098756713)
+
+## Model
+* [13 条咒语挖掘 GPT-4 最大潜力，Github 万星 AI 导师火了，网友：隔行再也不隔山了](https://m.ithome.com/html/699834.htm)
+
+#### DeepSeek
 * [告别ChatGPT，本地免费部署DeepSeek？（自测可用）](https://zhuanlan.zhihu.com/p/20999187883)
 * [如何在本地部署DeepSeek-R1模型？](https://www.zhihu.com/question/10630134422)
 * [如何在本地部署DeepSeek-R1模型？(Teenage的回答，注意看评论)](https://www.zhihu.com/question/10630134422/answer/89392959502)
 * [如何在本地部署DeepSeek-R1模型？(qin meng的回答)](https://www.zhihu.com/question/10630134422/answer/89324504716)
 
-## OpenClaw
+#### 千问(Qwen)
+* [这个开源模型，拯救了我失去AI的焦虑 | Qwen4-35B-A3B深度使用报告](https://www.bilibili.com/video/BV19pSFzcEkM)
 
-#### Articles
-* [OpenClaw 凉了吗？我们和它的核心开发者聊了聊](https://baijiahao.baidu.com/s?id=1865492701930414645)
-
-#### Setup
-* [OpenClaw的安装与配置详细教程（Windows11+WSL2+Deepseek）](https://zhuanlan.zhihu.com/p/2008182925712183676)
-* [OpenClaw WSL 安装指南](https://github.com/spoto-team/openclaw-wsl-guide/tree/main)
-  * [OpenClaw 国内 API 配置指南](https://github.com/spoto-team/openclaw-minimax-guide)
-  * [Ubuntu 虚拟机安装 OpenClaw 完整流程](https://github.com/spoto-team/openclaw-ubuntu-guide)
-* [OpenClaw保姆级教程：带你免费调用Qwen3.5，小白也能懂！(ollama)](https://www.bilibili.com/video/BV19CZeBPEfa)
-* [OpenClaw 用 npm 全局安装总失败，明明 Git 和 Node 都装好了，到底卡在哪一步？](https://wenku.csdn.net/answer/59vsevto4tyo)
-* [[Bug]: Open claw installation fails on npm: ! npm install failed for openclaw@latest #23861](https://github.com/openclaw/openclaw/issues/23861)
-
-#### Models
-* MiniMax
-  * * [在 OpenClaw（原 Clawdbot）中配置 MiniMax M2.5 模型](https://platform.minimaxi.com/docs/coding-plan/openclaw)
-  * [Openclaw+Minimax使用体验指南](https://blog.csdn.net/weixin_45970022/article/details/158650269)
-  * [OpenClaw大模型切换踩坑指南：从Kimi2.5到MiniMax2.1的配置经验分享](https://zhuanlan.zhihu.com/p/2004167342167434258)
-  * [Openclaw+Minimax使用体验指南](https://blog.csdn.net/weixin_45970022/article/details/158650269)
-  * [配置国产大模型：通义千问 / 智谱 GLM / Moonshot 接入指南](https://clawcn.net/guides/domestic-models)
-  * [MiniMax又又来吃龙虾肉了！OpenClaw真·一键部署，还有上万专家智能体等你差遣](https://zhuanlan.zhihu.com/p/2010135021806195410)
-  * [超详细教程：打通OpenClaw与Discord，用MiniMax 2.1打造你的超级AI助手](https://cloud.tencent.com/developer/article/2626781)
-  * [MiniMax 与 OpenClaw 更搭：为什么这对组合才是国内玩家的最优解](https://zhuanlan.zhihu.com/p/2005947884269499490)
-
-#### Channel
-* 飞书
-  * [飞书](https://docs.openclaw.ai/zh-CN/channels/feishu)
-  * [Clawdbot 对接飞书详细教程 手把手搭建你的专属 AI 助手](https://blog.csdn.net/qq_31470439/article/details/157502232)
-  * [一文完全搞懂OpenClaw（Clawdbot）附飞书对接教程！](https://www.feishu.cn/content/article/7602519239445974205)
-  * [OpenClaw飞书官方插件使用指南（公开版）](https://bytedance.larkoffice.com/docx/MFK7dDFLFoVlOGxWCv5cTXKmnMh)
-  * [OpenClaw 完整安装与配置文档（包含Minimax/deepseek模型接入、飞书机器人接入）](https://zhuanlan.zhihu.com/p/2012898191738156487)
-  * [飞书 AI 助手](https://github.com/AlexAnys/awesome-openclaw-usecases-zh/blob/main/usecases/cn-feishu-ai-assistant.md)
-  * [飞书官方插件安装指南](https://github.com/AlexAnys/openclaw-feishu/blob/main/docs/feishu-official-plugin.md)
-* [OpenClaw 里 TAVILY_API_KEY 明明写在 ~/.bashrc，为什么还是失效？一次完整排查与修复](https://blog.csdn.net/weixin_41736460/article/details/158769952)
-
-#### Security
-* [赶快避坑！新版龙虾变傻了？](https://www.bilibili.com/video/BV1ATPQz5EMT)
-* [局域网访问 OpenClaw 配置指南](https://blog.csdn.net/liuzi511/article/details/158928391)
-* [OpenClaw 完全部署指南：从入门到安全加固](https://zhuanlan.zhihu.com/p/2004187601276540473)
-* [别等被盗了才后悔：AI 项目必做的 API Key 安全配置，10 分钟搞定](https://zhuanlan.zhihu.com/p/2012152136667002644)
-* [Keep your API keys safe in OpenClaw: A guide to secrets](https://lumadock.com/tutorials/openclaw-secrets-management)
-* [API Key Management and Secret Rotation for Openclaw](https://www.openclawsetuppro.com/learn/openclaw-api-key-management)
-
-#### Browser
-* [OpenClaw浏览器在Linux中的配置指南](https://juejin.cn/post/7615932190786748470)
+## Sub2API
+* [自建 API 中转站：告别模型造假和跑路，Sub2Api 一站搞定](https://1opc.ai/article/731/openclaw-api-sub2api-cloudflare-docker-codex-claud)
+* [小白自建中转站，应该选什么项目？一篇讲清 CPA、NewAPI 和 sub2api](https://zhuanlan.zhihu.com/p/2025962117715477263)
 
 ## 生成图片
 * [【Mac使用Z-Image生图教程】Draw Things配置方法与真实测试效果 Mac 下如何使用 Z-Image-Turbo？从安装到生图的完整教程](https://blog.csdn.net/weixin_41961749/article/details/155818077)
 * [千问生图 Qwen image 在 Mac平台 Draw Things软件使用参数分享 | 本地能跑吗？快不快？](https://www.bilibili.com/video/BV1WMvwzEEDC)
 * [更优秀的换脸方案，更好的扩图选择！Flux.2 klein draw things实现方法](https://www.bilibili.com/video/BV1iA6iBtE6q)
-
-## OpenCode
-* [OpenCode 超级详细入门指南，打造你的高效 AI 编程助手](https://zhuanlan.zhihu.com/p/1991988522329085820)
-* [Codex + Opencode Go + DeepSeek V4.1 Flash：瞪不完，根本瞪不完（附配置方法和脚本）](https://zhuanlan.zhihu.com/p/2099479735017460949)
-  * 知乎用户VWi0R7: 直接给 codex 上 ccswitch 不用正那么多事儿了
-  * systemX1: OpenCode go的速度比官方的慢多了
 
 ## Skills
 * [建议收藏！OpenClaw一定要装的10个技能！](https://www.bilibili.com/video/BV1NGPWzTEtb)
@@ -203,19 +210,6 @@
 * [安装登录ClawHub并给OpenClaw接入skills](https://cloud.tencent.com/developer/article/2634137)
 * Frontend
   * [一个 Skill 文件，彻底解决 AI 写前端”又丑又土”的问题](https://zhuanlan.zhihu.com/p/2003753772518753567)
-
-## Avatar（头像)
-* [[Bug] Webchat avatar endpoint /avatar/{agentId} returns 404 even with valid IDENTITY.md avatar #38439(看zhuSilence的回答：大小在2M以内才可以显示)](https://github.com/openclaw/openclaw/issues/38439)
-
-#### 应用
-* [Awesome OpenClaw 最佳用例合集（中文版）](https://github.com/AlexAnys/awesome-openclaw-usecases-zh)
-
-## WorkBuddy
-* [WorkBuddy最值得推荐的15个技能（10月最新版）](https://zhuanlan.zhihu.com/p/2092585426334790716)
-* [workbuddy 70元月套餐和opencode go套餐哪个划算？](https://www.zhihu.com/question/2066190043098756713)
-
-## Qwen4-35B-A3B
-* [这个开源模型，拯救了我失去AI的焦虑 | Qwen4-35B-A3B深度使用报告](https://www.bilibili.com/video/BV19pSFzcEkM)
 
 ## Text to Image(文生图)
 #### Articles
