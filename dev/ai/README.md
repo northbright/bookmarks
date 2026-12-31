@@ -208,6 +208,7 @@
 
 ## WorkBuddy
 * [WorkBuddy最值得推荐的15个技能（10月最新版）](https://zhuanlan.zhihu.com/p/2092585426334790716)
+* [workbuddy 70元月套餐和opencode go套餐哪个划算？](https://www.zhihu.com/question/2066190043098756713)
 
 ## Qwen4-35B-A3B
 * [这个开源模型，拯救了我失去AI的焦虑 | Qwen4-35B-A3B深度使用报告](https://www.bilibili.com/video/BV19pSFzcEkM)
