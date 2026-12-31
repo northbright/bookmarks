@@ -109,8 +109,9 @@
     * 生物科代表Intern: 最多V4 flash，4.1很大的你想多了
     * 不会扫码: 省token方面肯定回不了本，目前个人看来就两点比较强。1 是为了运行无审查版的本地大模型。2 为了防止隐私泄露。如果没有这两点需求，根本没必要去研究部署本地大模型。
 
-## Harness Engineering
+## Harness
 * [为什么 2026 年真正重要的是 Harness Engineering？](https://mp.weixin.qq.com/s/RwWfknFIFvJPIdsJMgeNiQ)
+* [DeepSeek-V4.1-Flash-1017 应该搭配 哪个 Agent？ ？](https://www.zhihu.com/question/2095136056333096242)
 
 ## Chat-GPT && Codex
 #### Articles
