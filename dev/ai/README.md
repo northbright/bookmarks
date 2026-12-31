@@ -188,6 +188,9 @@
 
 ## OpenCode
 * [OpenCode 超级详细入门指南，打造你的高效 AI 编程助手](https://zhuanlan.zhihu.com/p/1991988522329085820)
+* [Codex + Opencode Go + DeepSeek V4.1 Flash：瞪不完，根本瞪不完（附配置方法和脚本）](https://zhuanlan.zhihu.com/p/2099479735017460949)
+  * 知乎用户VWi0R7: 直接给 codex 上 ccswitch 不用正那么多事儿了
+  * systemX1: OpenCode go的速度比官方的慢多了
 
 ## Skills
 * [建议收藏！OpenClaw一定要装的10个技能！](https://www.bilibili.com/video/BV1NGPWzTEtb)
