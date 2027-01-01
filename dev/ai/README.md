@@ -197,6 +197,7 @@
 
 #### GPT
 * [全网最完整的GPT-6.3Astra视频高级用法合集！](https://www.bilibili.com/video/BV1ZyStzSEPm)
+* [一条视频学会GPT-6.3Astra全部办公用法！](https://www.bilibili.com/video/BV1G72Fz9EgB)
 
 #### 千问(Qwen)
 * [这个开源模型，拯救了我失去AI的焦虑 | Qwen4-35B-A3B深度使用报告](https://www.bilibili.com/video/BV19pSFzcEkM)
