@@ -192,6 +192,7 @@
 * [如何在本地部署DeepSeek-R1模型？](https://www.zhihu.com/question/10630134422)
 * [如何在本地部署DeepSeek-R1模型？(Teenage的回答，注意看评论)](https://www.zhihu.com/question/10630134422/answer/89392959502)
 * [如何在本地部署DeepSeek-R1模型？(qin meng的回答)](https://www.zhihu.com/question/10630134422/answer/89324504716)
+* [DeepSeek 大肥鱼省钱秘籍：六大 Harness 平台性价比终极横评！](https://www.bilibili.com/video/BV1rv2TzsE4Q)
 
 #### 千问(Qwen)
 * [这个开源模型，拯救了我失去AI的焦虑 | Qwen4-35B-A3B深度使用报告](https://www.bilibili.com/video/BV19pSFzcEkM)
