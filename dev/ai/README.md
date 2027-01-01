@@ -17,6 +17,7 @@
     * 提示词，AI课程 -> 不值钱
     * 信的客户，你踩过的坑，练出来的眼光 -> 值钱（每天给他们留点时间）
     * 工业时代，体力被机器取代。AI 时代，智利又被 AI 取代。人剩下的最值钱的只有“信任”
+* [2026年，国产大模型经历了什么？](https://www.bilibili.com/video/BV1rk2CzxEEZ)
 
 ## 本地部署
 * [花1000亿Token雇神替我打工365天后……](https://www.bilibili.com/video/BV1WTUrz8E1i/)
