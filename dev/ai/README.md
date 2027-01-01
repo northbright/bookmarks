@@ -194,6 +194,19 @@
 * [如何在本地部署DeepSeek-R1模型？(Teenage的回答，注意看评论)](https://www.zhihu.com/question/10630134422/answer/89392959502)
 * [如何在本地部署DeepSeek-R1模型？(qin meng的回答)](https://www.zhihu.com/question/10630134422/answer/89324504716)
 * [DeepSeek 大肥鱼省钱秘籍：六大 Harness 平台性价比终极横评！](https://www.bilibili.com/video/BV1rv2TzsE4Q)
+* [Deepseek做视频便宜5倍，能打吗？](https://www.bilibili.com/video/BV1aFn46SEvh)
+  * 使用模型做 HTML 动画的提示词的案例
+    * 做一个15秒的小动画（1080p):一只橘猫想跳上桌子够鱼,两次失败，第三次成功。表情要有变化。
+    * 在当前目录写一个自包含的 index.html。
+    * 不联网，不实用外部资源。字体使用系统自带字体。
+    * 所有画面元素都用代码绘制(HTML/CSS/SVG/Canvas/WebGL均可)
+    * 不使用AI生图或者外部图片素材。
+    * 动画由Javascript按时间驱动，打开页面即从0秒开始播放，总长15秒。
+    * 页面里提供全局函数window.seek(秒),调用后画面立刻呈现该时间点的状态（用于逐帧导出视频，动画状态只能由时间决定，不要用随机数，或者使用固定种子）
+  * 3D 场景的提示词案例
+    * 用Three.js做1个15秒的3D镜头(1080p):一座中式小院从空地上一点点搭起来，镜头绕一圈，最后天黑亮灯。
+    * 交付要求：自包含index.html，全部用代码画，按时间驱动，提供windows.seek(秒)
+    * 当前目录已经放好 Three.js r184，用./three.module.js相对路径引入，不要从网上加载
 
 #### GPT
 * [全网最完整的GPT-6.3Astra视频高级用法合集！](https://www.bilibili.com/video/BV1ZyStzSEPm)
